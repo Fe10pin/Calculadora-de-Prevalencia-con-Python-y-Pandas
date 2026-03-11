@@ -1,7 +1,7 @@
 # Calculadora de Prevalencia de Enfermedades (Python)
 
 ## Descripción General
-Este proyecto implementa una función en Python para calcular la prevalencia de una enfermedad utilizando datos tabulares.  
+Este proyecto implementa una función en Python para calcular la prevalencia de una enfermedad utilizando datos .  
 La función calcula la proporción de casos respecto al tamaño total de la población y agrega el resultado como una nueva columna dentro del conjunto de datos.
 
 Este tipo de cálculo es común en análisis epidemiológico, salud pública y proyectos de análisis de datos.
